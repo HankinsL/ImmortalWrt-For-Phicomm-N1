@@ -5,9 +5,8 @@
 [luci-app-passwall](https://github.com/Openwrt-Passwall/openwrt-passwall)：科学上网。<br>
 [luci-app-openclash](https://github.com/vernesong/OpenClash): 科学上网。<br>
 [luci-app-mosdns](https://github.com/sbwml/luci-app-mosdns):  DNS转发器。<br>
-[luci-app-adguardhome](https://github.com/MIAOBUSI/luci-app-adguardhome):  网络广告和跟踪器拦截。<br>
 [luci-app-podman](https://github.com/Zerogiven-OpenWRT-Packages/luci-app-podman)：容器管理。<br>
 ***
 # 致谢
 本项目修改自nantayo的[N1-OpenWrt](https://github.com/nantayo/N1-OpenWrt)。<br>
-本项目基于 [ImmortalWrt-24.10](https://github.com/immortalwrt/immortalwrt/tree/openwrt-24.10)源码编译，使用ophub的[脚本](https://github.com/ophub/amlogic-s9xxx-openwrt)和flippy的[内核](https://github.com/ophub/kernel/releases/tag/kernel_flippy)打包成完整固件，感谢开发者们的无私分享。<br>
+本项目基于 [ImmortalWrt-25.12](https://github.com/immortalwrt/immortalwrt/tree/openwrt-25.12)源码编译，使用ophub的[脚本](https://github.com/ophub/amlogic-s9xxx-openwrt)和flippy的[内核](https://github.com/ophub/kernel/releases/tag/kernel_flippy)打包成完整固件，感谢开发者们的无私分享。<br>
